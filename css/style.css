@@ -1,0 +1,92 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: linear-gradient(to bottom, orange, yellow);
+    height: 100vh;
+    overflow: hidden;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 200px;
+}
+#logo{
+    height: 150px;
+    margin-left: 300px;
+}
+#pokedex{
+    height: 120px;
+}
+#link-poke{
+    margin-left: 500px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#poke-btn{
+    background: none;
+    color: red;
+    font: 1em sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    padding: 10px;  
+    border-radius: 10px;
+    border-color: red;
+}
+.manoel{
+    align-items: center;
+
+}
+main{
+    display: flex;
+    align-items: center;
+}
+.container-form{
+    margin-left: 430px;
+    height: 360px;
+    width: 500px;
+}
+.container-form input{
+    border: none;
+    width: 90%;
+    height: 40px;
+    margin: 10px;
+    border-radius: 10px;
+
+}
+.container-form button{
+    border: none;
+    width: 91%;
+    height: 50px;
+    margin: 10px;
+    background-color: rgb(247, 59, 59);
+    color: white;
+    border-radius: 10px;
+}
+.container-form h1{
+    margin: 20px;
+    margin-left: 30px;
+    color: white;
+}
+#poke-btn:hover{
+    cursor: pointer;
+    background-color: red;
+    color: white;
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+main img{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+p{
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+.btn :hover{
+    cursor: pointer;
+}
